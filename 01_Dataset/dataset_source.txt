@@ -1,0 +1,29 @@
+================================================================================
+DATASET PROVENANCE & ATTRIBUTION DETAILS
+================================================================================
+
+Project Title: SkyGrievance Analyzer: Civil Aviation Grievance Analytics
+Institution: Maharaja Institute of Technology Mysore (MIT Mysore)
+Department: Department of Computer Science & Engineering (Artificial Intelligence)
+Course: Data Science (M23BCA503) | V Semester | AY 2026-2027
+
+Dataset Name: AirSewa - Airport Services Data
+Publisher: Ministry of Civil Aviation (MoCA), Government of India
+Platform / Repository: AIKosh (IndiaAI National Artificial Intelligence Portal)
+Original Source URL:
+https://aikosh.indiaai.gov.in/home/datasets/details/airsewa_airport_services_data_1.html
+
+Licensing: Open Government Data License - India (OGD-India)
+Category / Domain: Transportation, Logistics, and Civil Aviation Redressal
+Format: CSV (Comma-Separated Values)
+Raw Records Count: 8,220 rows
+Raw Columns Count: 26 features
+Cleaned Records Count: 7,787 rows
+Cleaned Columns Count: 18 features
+
+Description:
+This dataset records citizen interactions with the Government of India's AirSewa initiative,
+specifically service-related passenger complaints and inquiries regarding airlines, airport operators,
+security (CISF), customs, and immigration authorities. It covers operational areas including ticketing
+refunds, flight delays, baggage handling, check-in, cleanliness, waiting facilities, and security screening.
+================================================================================

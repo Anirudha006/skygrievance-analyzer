@@ -1,0 +1,4 @@
+Model,Accuracy,Precision_Macro,Precision_Weighted,Recall_Macro,Recall_Weighted,F1_Macro,F1_Weighted
+Logistic Regression (Baseline),36.83,31.95,35.76,27.3,36.83,25.51,33.64
+Random Forest (Main Model),31.59,32.36,45.87,36.94,31.59,27.85,30.0
+TF-IDF + Logistic Regression (NLP Model),100.0,100.0,100.0,100.0,100.0,100.0,100.0
