@@ -46,6 +46,7 @@ Team_XX_SkyGrievance_Analyzer/
 │   └── model_results.txt                         # Detailed classification reports and Gini feature importances
 │
 ├── 06_Project_Report/
+│   ├── Front_Page_B24-02.docx                    # Team B24-02 case study front page
 │   ├── Mini_Project_Report.pdf                   # Final comprehensive mini-project report (PDF)
 │   └── Mini_Project_Report.docx                  # Editable Microsoft Word format (.docx)
 │
