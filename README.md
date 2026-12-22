@@ -124,3 +124,14 @@ Three models were evaluated on an 80/20 stratified split across the 12 grievance
 | **Logistic Regression (Baseline)** | 39.73% | 29.14% | 28.86% | 27.30% | 36.62% |
 | **Random Forest (Main Model)** | 33.25% | 32.98% | 37.38% | 29.44% | 32.48% |
 | **TF-IDF + Logistic Regression (NLP)** | **99.94%** | **99.88%** | **99.87%** | **99.87%** | **99.94%** |
+
+---
+
+## 👥 Team & Attribution
+
+- **Team:** `B24-02` — Department of CSE (Artificial Intelligence), MIT Mysore
+  - **Anirudha K** (`4MH24CA008`)
+  - **Madhava M.** (`4MH24CA025`)
+- **Dataset:** AirSewa - Airport Services Data (Ministry of Civil Aviation, Govt. of India via AIKosh), licensed under **OGD-India**.
+- **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and development guidelines.
+- **License:** Source code is released under the [MIT License](LICENSE).
