@@ -90,8 +90,12 @@ Team_XX_SkyGrievance_Analyzer/
 pip install -r requirements.txt
 ```
 
-### 2. Run Individual Source Modules
+### 2. Run the Full Pipeline or Individual Modules
 ```powershell
+# Run the complete end-to-end pipeline
+python run_pipeline.py
+
+# Or run individual stages:
 # Preprocess dataset
 python 03_Source_Code/data_preprocessing.py
 
