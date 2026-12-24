@@ -1,0 +1,15 @@
+[project]
+name = "skygrievance-analyzer"
+version = "1.0.0"
+description = "End-to-end data science and NLP/ML pipeline for analyzing Indian civil aviation passenger grievances (AirSewa dataset)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Anirudha K" },
+    { name = "Madhava M." },
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
