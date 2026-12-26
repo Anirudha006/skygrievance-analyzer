@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or analysis, please cite it as below."
+title: "SkyGrievance Analyzer: Civil Aviation Grievance Analytics"
+type: software
+authors:
+  - family-names: "K"
+    given-names: "Anirudha"
+    affiliation: "Maharaja Institute of Technology Mysore"
+  - family-names: "M."
+    given-names: "Madhava"
+    affiliation: "Maharaja Institute of Technology Mysore"
+repository-code: "https://github.com/Anirudha006/skygrievance-analyzer"
+license: MIT
+keywords:
+  - data-science
+  - nlp
+  - machine-learning
+  - civil-aviation
+  - airsewa
