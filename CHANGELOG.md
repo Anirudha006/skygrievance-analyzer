@@ -2,6 +2,13 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.2] - 2026-12-27
+### Added
+- GitHub issue chooser configuration (`.github/ISSUE_TEMPLATE/config.yml`).
+- Dependabot configuration (`.github/dependabot.yml`) for weekly `pip` and `github-actions` updates.
+- Notebook and deliverable validation tests (`tests/test_notebooks_and_reports.py`).
+- Dataset schema reference (`docs/DATA_DICTIONARY.md`).
+
 ## [1.0.1] - 2026-12-26
 ### Added
 - GitHub feature request issue template (`.github/ISSUE_TEMPLATE/feature_request.md`).
