@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project Documentation
+    url: https://github.com/Anirudha006/skygrievance-analyzer#readme
+    about: Read the quick execution guide and dataset details in README.md.
