@@ -2,6 +2,13 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.3] - 2026-12-29
+### Added
+- Pipeline architecture overview (`docs/ARCHITECTURE.md`).
+- Data-quality invariant tests (`tests/test_data_quality.py`).
+- Repository `CODEOWNERS` file (`.github/CODEOWNERS`).
+- Documentation links in `README.md`.
+
 ## [1.0.2] - 2026-12-27
 ### Added
 - GitHub issue chooser configuration (`.github/ISSUE_TEMPLATE/config.yml`).
