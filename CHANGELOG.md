@@ -2,6 +2,13 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.4] - 2026-12-30
+### Added
+- Model card summarizing evaluated classifiers and limitations (`docs/MODEL_CARD.md`).
+- Documentation presence tests (`tests/test_docs.py`).
+- `Makefile` with `install`, `pipeline`, `test`, and `lint` targets.
+- Model Card link in `README.md`.
+
 ## [1.0.3] - 2026-12-29
 ### Added
 - Pipeline architecture overview (`docs/ARCHITECTURE.md`).
