@@ -2,6 +2,12 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.5] - 2026-12-31
+### Added
+- Quickstart guide (`docs/QUICKSTART.md`) and link in `README.md`.
+- Configuration and dependency manifest tests (`tests/test_config.py`).
+- Repository and Issues URLs in `pyproject.toml`.
+
 ## [1.0.4] - 2026-12-30
 ### Added
 - Model card summarizing evaluated classifiers and limitations (`docs/MODEL_CARD.md`).
