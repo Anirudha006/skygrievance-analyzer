@@ -2,6 +2,12 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.6] - 2027-01-01
+### Added
+- Troubleshooting guide (`docs/TROUBLESHOOTING.md`) and link in `README.md`.
+- Pipeline runner stage validation test (`tests/test_runner.py`).
+- Updated `tests/test_docs.py` to cover `QUICKSTART.md` and `TROUBLESHOOTING.md`.
+
 ## [1.0.5] - 2026-12-31
 ### Added
 - Quickstart guide (`docs/QUICKSTART.md`) and link in `README.md`.
