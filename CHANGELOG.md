@@ -2,6 +2,12 @@
 
 All notable changes to **SkyGrievance Analyzer** are documented in this file.
 
+## [1.0.7] - 2027-01-02
+### Added
+- Frequently Asked Questions guide (`docs/FAQ.md`) and link in `README.md`.
+- AST-level entrypoint validation tests for `03_Source_Code/` (`tests/test_source_modules.py`).
+- Updated `tests/test_docs.py` to verify `docs/FAQ.md`.
+
 ## [1.0.6] - 2027-01-01
 ### Added
 - Troubleshooting guide (`docs/TROUBLESHOOTING.md`) and link in `README.md`.
