@@ -18,6 +18,7 @@ DOC_FILES = [
     "docs/MODEL_CARD.md",
     "docs/QUICKSTART.md",
     "docs/TROUBLESHOOTING.md",
+    "docs/FAQ.md",
 ]
 
 
