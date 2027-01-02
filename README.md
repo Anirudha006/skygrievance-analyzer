@@ -138,7 +138,7 @@ Three models were evaluated on an 80/20 stratified split across the 12 grievance
   - **Madhava M.** (`4MH24CA025`)
 - **Dataset:** AirSewa - Airport Services Data (Ministry of Civil Aviation, Govt. of India via AIKosh), licensed under **OGD-India**.
 - **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and development guidelines.
-- **Documentation:** See [Quickstart Guide](docs/QUICKSTART.md), [Architecture Overview](docs/ARCHITECTURE.md), [Data Dictionary](docs/DATA_DICTIONARY.md), [Model Card](docs/MODEL_CARD.md), and [Troubleshooting](docs/TROUBLESHOOTING.md).
+- **Documentation:** See [Quickstart Guide](docs/QUICKSTART.md), [Architecture Overview](docs/ARCHITECTURE.md), [Data Dictionary](docs/DATA_DICTIONARY.md), [Model Card](docs/MODEL_CARD.md), [Troubleshooting](docs/TROUBLESHOOTING.md), and [FAQ](docs/FAQ.md).
 - **Security:** See [SECURITY.md](SECURITY.md) for data privacy and vulnerability reporting.
 - **Testing:** Run `pytest -v` locally to verify dataset integrity and module imports (automated via GitHub Actions).
 - **License:** Source code is released under the [MIT License](LICENSE).
